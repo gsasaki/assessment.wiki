@@ -54,8 +54,10 @@ nano .bashrc
 最終行に以下を追記
 
 export PS1="[\u@setu \W]\$ "
+
 （ユーザー、サーバー名、カレントディレクトリー）
-＊アパッチのインストール
+
+### アパッチのインストール
 
 インストール
 sudo apt install apache2
